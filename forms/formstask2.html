@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width>>, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<center><img src="./forms/apsrtc.jpeg"></center>
+
+<form action="./submit.html">   
+       <fieldset>
+        <legend style="color: blue;"> applicant detailes</legend>
+ <table>
+    <tr>
+        <label for="name">name:</label>
+        <input type="text" id="name" name="name" maxlength="20">
+        &nbsp;&nbsp;&nbsp;
+        <label for="f">fathersname:<span style="color: red;">*</span></label>
+        <input type="text" id="f" name="father">
+        </tr>
+        <br>
+        <br>
+        <br>
+<tr>
+        <label for="dob">date of birth:</label>
+        <input type="date" name="dob" id="dob">
+         &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;
+        <label for="gender">gender:</label>
+        <input type="radio" id="gender" name="gender" value="male">male
+        <input type="radio" id="gender" name="gender" value="female">female
+</tr>
+        <br>
+        <br>
+        <br>
+        <tr>
+         <label for="whatsappno">whatsapp no:</label>
+        <input type="tel" id="wwhatsappno" name="whaatsappno">
+         &nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;
+        <label for="em">email</label>
+        <input type="email" id="em" name="email">
+        </tr>
+        <br>
+        <br>
+        <br>
+        <label for="photo">photo</label>
+        <input type="file" id="photo">
+        
+        <label for="adhar">adharno</label>
+        <input type="text" id="adhar" name="adhar">
+        <br>
+       
+        <br>
+        <br>
+       
+        <br>
+        <br>
+ </table>
+ <input type="submit">
+
+       </fieldset>
+
+    </form>
+<body>
+    <form>
+        <fieldset>
+            <legend style="background-color: aqua;"> residential address detailes</legend>
+            <label for=>applicants address</label>
+        <textarea rows="5" cols="20">
+           </textarea>
+           &nbsp; &nbsp; &nbsp;
+        <label>district</label>  
+        <select>
+            <option value="hyderbad">hyderbad</option>
+            <option value="nalgonda">nalgonda</option>
+        </select> 
+        <br>
+        <br>
+        <br
+        <label>mandal</label>
+        <select>
+            <option value="hyderbad">hyderbad</option>
+            </select>
+        &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp;
+        
+        <label>village</label>
+        <select>
+        <option value="kondapur">kondapur</option>
+        </select>
+        <br>
+        <br>
+        <br>
+        <label for="pin">pincode</label>
+        <input type="text" id="pin" name="pin">
+
+        </fieldset>
+        
+    </form>
+
+
+    <form>
+        <fieldset>
+            <legend style="background-color: aqua;">pass type details</legend>
+            <label>city</label>
+        <select>
+            <option value="hyderbad" disabled selected>hyderbad</option>
+            <option value="vizag">vizag</option>
+            <option value="vijaywada">vijaywada</option>
+        </select>
+        <br>
+        <br>
+        <label>pass type</label>
+        <select>
+            <option value="greater pass">greater pass</option>
+            <option value="elderpass">elderpass</option>
+        </select>
+        <br>
+        <br>
+        <label>from place district</label>
+        <select>
+            <option value="select" disabled selected>...select..</option>
+            <option value="medak">medak</option>
+            <option value="nalgonda">nalgonda</option>
+        </select>
+        <br>
+        <br>
+        <label>from place</label>
+            <input type="text">
+            
+                 </select>
+        &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp;
+        <label>to place</label>
+        <input type="text">
+        <br>
+        <br>
+        <label>route</label>
+            <select>
+                <option  value="select" disabled selected>...select....</option>
+                <option value="highway">highway</option>
+                <option value="village">village</option>
+            </select>
+
+        </fieldset>
+        
+    </form>
+
+    <form action="./submit.html"> 
+        <fieldset>
+            <legend style="background-color: aqua;">mode of payment details</legend>
+            <label for="pay">payment mode</label>
+        <select name="pay" id="pay">
+            <option value="select payment mode" disabled selected>select payment mode</option>
+            <option value="phone pay">phonepay</option>
+            <option value="googlepay">googlepay</option>
+            <option value="paytm">paytm</option>
+        </select>
+        <br>
+        <br>
+        <label for="pass">pass delivery mode</label>
+        <select name="pass" id="pass">
+            <option value="select pass delivery" disabled selected>select pass delivery</option>
+            <option value="online">oneline</option>
+            <option value="offline">offline</option>
+        </select>
+        <br>
+        <br>
+        <label for="cen">center at whichyou want to collect</label>
+        <select name="cen" id="cen">
+            <option value="select" disabled selected>...select...</option>
+        </select>
+        <br>
+
+        </fieldset>
+        <button>submit</button>
+    </form>
+</body>
+</html>
